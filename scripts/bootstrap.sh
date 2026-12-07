@@ -4,7 +4,7 @@
 rm -rf ~/.dotfiles && git clone https://github.com/mkharis/dotfiles.git ~/.dotfiles
 
 # replace Neovim config with a fresh clone
-rm -rf ~/.config/nvim && git clone https://github.com/mkharis/NvChad-starter.git ~/.config/nvim
+rm -rf ~/.config/nvim && git clone https://github.com/mkharis/LazyVim-starter.git ~/.config/nvim
 
 # clone tmux plugin manager (tpm)
 rm -rf ~/.tmux/plugins/tpm && git clone https://github.com/tmux-plugins/tpm.git ~/.tmux/plugins/tpm
