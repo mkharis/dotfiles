@@ -7,6 +7,7 @@ brew upgrade
 # languages, runtimes, and package managers
 packages=(
     composer                    # PHP dependency manager
+    go                          # Go programming language
     node                        # JavaScript runtime
     uv                          # Python package and virtualenv manager
 )
@@ -22,12 +23,12 @@ packages+=(
     fzf                         # fuzzy finder
     gdu                         # disk usage analyzer
     gh                          # GitHub CLI
+    herdr                       # terminal workspace manager for AI agents
     lazygit                     # Git TUI
     neovim                      # text editor
     ripgrep                     # text search
     starship                    # shell prompt
     stow                        # dotfile symlink manager
-    tmux                        # terminal multiplexer
     tree-sitter-cli             # parser generator for editors
     zoxide                      # directory jumping
 )
