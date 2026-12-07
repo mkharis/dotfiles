@@ -110,7 +110,7 @@ eval "$(fzf --zsh)"
 eval "$(starship init zsh)"
 eval "$(zoxide init zsh)"
 
-alias cat="bat --style=plain --pager=never"
+alias cat="bat --style=plain --paging=never"
 alias cd="z"
 alias l.="eza -d --icons=always .*"
 alias l1="eza -1 --icons=always"
